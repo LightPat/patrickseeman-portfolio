@@ -10,7 +10,7 @@ export default function Hero() {
       <p className="mt-1 text-sm text-neutral-500">Cleveland, OH</p>
 
       <p className="mt-6 max-w-2xl leading-relaxed text-neutral-800">
-        I build and operate production systems that turn clinical text and images into structured, reusable data for research and registry operations. At Cleveland Clinic this includes rules-based NLP for case finding, OCR pipelines for pathology reports, reusable Python modules, cohort tools, and data-delivery packages over Epic and Snowflake/EDV. Secondary evidence of shipping complete production systems includes leading a cross-platform Unity/C# MMORPG (REST APIs for accounts and progression) and full-stack Web3 applications.
+        I build and operate production systems that turn clinical text and images into structured, reusable data for research and registry operations. At Cleveland Clinic this includes rules-based NLP for case finding, OCR pipelines for pathology reports, reusable Python modules, cohort tools, and data-delivery packages over Epic and Snowflake/EDV. I also ship complete production systems, including a Unity/C# MMORPG with REST APIs and full-stack Web3 applications.
       </p>
 
       <div className="mt-6 flex flex-wrap items-center gap-4 text-sm">

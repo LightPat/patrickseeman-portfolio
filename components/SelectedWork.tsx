@@ -5,7 +5,7 @@ export default function SelectedWork() {
     <section id="work" className="max-w-4xl mx-auto px-6 py-16">
       <h2 className="text-2xl font-semibold tracking-tight">Selected Work</h2>
 
-      <div className="mt-8 space-y-6">
+      <div className="mt-8 space-y-8">
         <CaseStudyCard
           title="Case Finding Automation"
           subtitle="Rules-based NLP · Pathology reports · Cleveland Clinic (Taussig Cancer Institute)"
