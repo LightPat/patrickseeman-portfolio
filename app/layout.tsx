@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Patrick Seeman — Research Data Scientist",
+  title: "Patrick Seeman | AI & Data Science",
   description:
     "Portfolio of Patrick Seeman: production clinical NLP, OCR, and data-pipeline systems at Cleveland Clinic.",
   manifest: "/site.webmanifest",
